@@ -13,11 +13,15 @@ rooms: ObjectId<Room>[];;
 <details>
 <summary><b>/login [POST]</b></summary>
 
-Logs the user in via Spotify. Makes an entry into our database with specified model and the data given by spotify.
+---
+<small>Logs the user in via Spotify. Makes an entry into our database with specified model and the data given by spotify.</small>
 
+##### Response - 200 [OK]
+If user authenticates. Return the user object
+
+##### Response 400 [BAD REQUEST]
+If the user cannot authenticate
 </details>
-
-
 
 
 ## Spotify
