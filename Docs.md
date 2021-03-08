@@ -58,7 +58,7 @@ name: string;
 
 ### Routes
 <details>
-<summary><b>/tag?name=<name> [GET]</b></summary>
+<summary><b>/tag?name={name} [GET]</b></summary>
 
 Gets a tag with a specified name. If the tag isn't present, makes a new object and stores it. 
 
