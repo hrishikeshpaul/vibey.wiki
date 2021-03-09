@@ -4,7 +4,6 @@
 ```typescript
 name: string;
 email: string;
-votes: string;
 rooms: ObjectId<Room>[];
 likes: ObjectId<User>[];
 ```
