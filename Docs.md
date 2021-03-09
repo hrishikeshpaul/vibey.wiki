@@ -5,7 +5,8 @@
 name: string;
 email: string;
 votes: string;
-rooms: ObjectId<Room>[];;
+rooms: ObjectId<Room>[];
+likes: ObjectId<User>[];
 ```
 
 ### Routes
