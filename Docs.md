@@ -23,6 +23,14 @@ If the user cannot authenticate
 </details>
 
 
+<details>
+<summary><b>/logout [POST]</b></summary>
+
+Logs the user out. Clear cookies on client side as well as on server side. Route to the home page.
+
+</details>
+
+
 ## Spotify
 <details>
 <summary><b>/playlists?limit={limit}&offset={offset} [GET]</b></summary>
