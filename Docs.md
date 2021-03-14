@@ -250,6 +250,9 @@ score: number;
 
 ##### Response 400 [BAD REQUEST]
 Invalid tag name (missing/invalid length)
+```typescript
+{ error: string }
+```
 
 
 ##### Response 401 [BAD REQUEST]
