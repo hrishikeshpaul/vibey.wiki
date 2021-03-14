@@ -250,11 +250,15 @@ score: number;
 
 ##### Response 400 [BAD REQUEST]
 Invalid tag name (missing/invalid length)
-```typescript
-{ error: string }
+```
+{ error: Tag name required" }
+OR
+{ error: "Tag name exceeded maximum length" }
 ```
 
 
 ##### Response 401 [BAD REQUEST]
-Unauthenticated user
+```
+{ error: "Unauthorized" }
+```
 </details>
