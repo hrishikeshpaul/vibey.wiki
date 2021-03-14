@@ -240,6 +240,10 @@ Returns the found tag.
 ##### Response - 201 [OK]
 Return the newly created tag object.
 
+##### Response 400 [BAD REQUEST]
+Invalid tag name (missing/invalid length)
+
+
 ##### Response 401 [BAD REQUEST]
 Unauthenticated user
 </details>
