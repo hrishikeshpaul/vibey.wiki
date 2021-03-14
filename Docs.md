@@ -220,6 +220,7 @@ eventType: SONG | BROADCAST | USER_ENTER | USER_LEAVE | CREATE_ROOM | CLOSE_ROOM
 ### Model
 ```typescript
 name: string;
+score: number;
 ```
 
 ### Routes
