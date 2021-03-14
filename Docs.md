@@ -236,9 +236,17 @@ name: string;
 
 ##### Response - 200 [OK]
 Returns the found tag.
+```typescript
+name: string;
+score: number;
+```
 
 ##### Response - 201 [OK]
 Return the newly created tag object.
+```typescript
+name: string;
+score: number;
+```
 
 ##### Response 400 [BAD REQUEST]
 Invalid tag name (missing/invalid length)
